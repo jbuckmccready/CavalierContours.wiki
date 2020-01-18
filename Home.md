@@ -1,7 +1,7 @@
 # Summary
 C++ header only library for offsetting open and closed 2D curves, including self intersecting curves. Supports polylines defined by straight line and constant radius arc segments, other curves may be offset by first approximating them as a polyline.
 
-<img src="https://raw.githubusercontent.com/CavalierContours/DocumentationResources/master/images/pretty_examples/example1.png" width="400"/> <img src="https://raw.githubusercontent.com/CavalierContours/DocumentationResources/master/images/pretty_examples/example2.png" width="400"/>
+<img src="https://raw.githubusercontent.com/CavalierContours/DocumentationResources/master/images/pretty_examples/example1.png" width="300"/> <img src="https://raw.githubusercontent.com/CavalierContours/DocumentationResources/master/images/pretty_examples/example2.png" width="300"/>
 
 <img src="https://raw.githubusercontent.com/CavalierContours/DocumentationResources/master/images/pretty_examples/example6.png" width="400"/> <img src="https://raw.githubusercontent.com/CavalierContours/DocumentationResources/master/images/pretty_examples/example7.png" width="400"/>
 
